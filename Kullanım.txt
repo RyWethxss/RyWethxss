@@ -1,0 +1,161 @@
+﻿SÜZÜL 3   /   Windows üzerinde şarkı sözleri
+
+Suzul.exe dosyasını aç ve Spotify masaüstü uygulamasında bir şarkı çal.
+Açıkken dosyaya yeniden çift tıklarsan görünüm paneline ulaşırsın.
+
+Ctrl + Shift + F10    Görünüm panelini aç
+Ctrl + Shift + F9     Ekrandaki sözleri ve ritim görünümünü gizle veya göster
+
+Saat yanındaki yeşil yıldıza sağ tıklayarak aynı seçeneklere ulaşabilirsin.
+Sol tıklama gizler veya gösterir. Kısayol başka bir uygulamada kullanılıyorsa
+simgeyi kullan. Oynatma durunca yazılar gizlenir.
+
+TİPOGRAFİ VE ŞARKIYA ÖZEL STİLLER
+
+Ctrl + Shift + F10 ile paneli açıp Tipografi’ye geç. “Parçaya göre” modu,
+başlık ve atmosferden yola çıkarak bilgisayardaki uygun yazı tiplerini seçer.
+Arka arkaya iki farklı şarkı çaldığında, birden fazla font varsa öncekini
+tekrarlamaz. Sabit font tüm şarkılarda seçilen yazı tipini kullanır.
+
+Kendi havuzum modunda bir font seçip Havuza ekle’ye bas. Havuzdaki adları
+noktalı virgülle ayır. Bulunamayan yazı tipleri atlanır. Kalınlık ve italik
+görünüm, bilgisayarda bulunan font ailesine göre değişebilir.
+
+Tek şarkıyı düzenlemek için önce “Bu parçaya sabitle”ye bas. Mevcut görünüm
+ve font o sanatçı ve başlık için kaydedilir. Artık yaptığın değişiklikler
+o şarkıya özgüdür. “Genel stile dön” kaydı yedekleyip genel ayarları yükler.
+“Stili dışa aktar” JSON dosyası oluşturur. “Stil al” ile bir stil açıldığında
+o anda düzenlenen genel veya şarkıya özel ayarlar değişir. Dosyaya fontların
+kendisi eklenmez. Örnek stil için examples klasöründe Gece-Stili.json var.
+
+OYNATICI
+
+Başlangıç kaynağı Spotify. Oynatıcı sekmesinde Windows’un etkin medya
+oturumunu, listede görünen belirli bir uygulamayı veya JSON dosyasını seç.
+Önce ilgili uygulamada bir parça açıp “Oturumları yenile”ye bas. Ardından
+seçimini “Uygula” ile kaydet. Windows modu için uygulamanın başlık ve süreyi
+Windows ile paylaşması gerekir. Web oynatıcıları tarayıcı adıyla görünebilir.
+Her sekme ayrı ayrı seçilemeyebilir. JSON bağlantısı Geliştirici sekmesinde
+ve GELISTIRICI.md dosyasında anlatılıyor.
+
+SÖZ ARŞİVİ
+
+1. Oynatıcı sekmesinden yerel arşiv klasörünü belirle. Varsayılan konum
+   %LOCALAPPDATA%\Suzul\Library. Yalnızca kendine ait arşiv klasörünü seç.
+2. Söz arşivi sekmesinde “Çalanı al” ile sanatçı ve şarkı adını doldur.
+3. LRC içe aktar veya kendi sözlerini satır satır yaz. Metindeki ilk satıra
+   tıkla. Parça çalarken her satırı duyduğunda “Zaman ekle”ye bas. Bir
+   sonraki satıra geçilir. Zaman biçimi [01:12.45] şeklindedir.
+4. “Arşive kaydet” aynı şarkının yerel kaydını öncelikli hale getirir.
+   Yerel düzenleme dosyası güncellenirken eski dosyanın yedeği tutulur.
+   İçe aktarılan LRC dosyası aynen kalır.
+5. Mevcut kayıtları üstteki kutuda ara, çift tıklayarak aç ve düzenle.
+   Kelime zamanlı kayıtlar JSON olarak gösterilir. Bir dosyayı dışarıda
+   değiştirdiğinde arşivde Yenile’ye, çalan şarkı için Geliştirici
+   sekmesinde “Sözleri yeniden oku”ya bas.
+
+Arşiv klasöründeki UTF-8 LRC ve JSON kayıtları önce aranır. Uygun zaman
+bilgisi yoksa ve izin açıksa çevrimiçi arama yapılır. Arşivi tamamen
+çevrimdışı kullanmak için Oynatıcı sekmesinde LRCLIB aramasını kapat.
+Sözleri otomatik yazıya dökme yoktur. Yazdığın metinleri kendin zamanla.
+
+
+GÖRÜNÜM
+
+Paneldeki manzara üzerinde tıklayarak veya sürükleyerek konumu belirle.
+Sabit konum seçersen her satır aynı noktada görünür. Rastgele bölge modunda
+kesik çizgili alan, satır merkezinin seçileceği bölgeyi gösterir. Ekran
+kenarlarında yazının kesilmemesi için merkez biraz içeri kayabilir.
+Önizleme örnektir. Ekranın oranı ve yazının uzunluğu gerçek konumu etkiler.
+
+“Her satırda eğimi değiştir” seçiliyken kaydırıcı iki yöndeki üst sınırı
+belirler. Kapalıyken −22° ile +22° arasında sabit açı seçebilirsin.
+Yıldızlar, Yörünge ve Sade seçeneklerini renklerle birlikte deneyebilirsin.
+Otomatik mod başlıktaki ve sözlerdeki Türkçe ve İngilizce sözcüklerden
+parçanın havasını tahmin eder. Hüzünlü parçalarda soluk mavi Gece, sıcak
+parçalarda yumuşak Köz, kararsız kaldığında gümüş rengi Ay ışığı temasını
+kullanır. Bu seçimi panelden değiştirebilirsin.
+
+“Sonraki satır uzaktan yaklaşsın” açıkken sıradaki söz soluk ve küçük
+belirir. Önce yaklaşır, sonra yavaşlar ve söylenirken son hareketini yapar.
+Çok hızlı satır geçişlerinde bu efekt atlanır. Girişte ve belirgin müzik
+aralarından sonra sözler ilk zaman etiketine kadar görünmez. İstersen bu seçeneği kapatabilirsin.
+
+Panel etkin olduğu sürece ekrandaki katman gizlenir. “Ekranda dene” paneli
+küçültür ve 10 saniye boyunca örnek sözler ile ritim görünümünü gösterir.
+“Tamam” paneli kapatır. Tercihler otomatik kaydedilir.
+
+ŞARKIYA ÖZEL SENKRON
+
+Sözler erken geliyorsa Ctrl + Shift + F7 ile 0,2 saniye geciktir.
+Geç geliyorsa Ctrl + Shift + F8 ile 0,2 saniye öne al.
+Kısayollar kullanılamıyorsa zamanlamayı simgenin menüsünden değiştirebilirsin.
+
+Daha büyük farklar için şarkı çalarken Ctrl + Shift + F10 ile paneli aç.
+“Satıra eşle”ye bas. Listedeki bir satırın ilk kelimesini duyduğun anda
+o satıra tıkla. Panel küçülür ve seçilen satır o ana hizalanır. Liste
+sabit kalır. Sözler ilerlediyse “Yenile”ye bas. Düzeltme aralığı ±30 saniye.
+Parçanın kendi zamanlama bölümündeki “Sıfırla” yalnızca o parçayı sıfırlar.
+Alttaki genel “Sıfırla” görünüm ayarlarını etkiler.
+
+Önceki sürümün genel zaman kaydırması uygulanmaz. Her kayıt için varsayılan
+sıfırdır. Yaptığın düzeltmeler yalnızca bilgisayarda, %LOCALAPPDATA%\Suzul\sync
+altında sanatçı, parça, albüm ve süreden üretilen bir kodla saklanır.
+Sabit düzeltme, kaynağın şarkı içinde değişen zamanlama hatalarını tamamen
+gideremez. Yalnızca seçilen kaydın kelime zamanları kullanılır. Kelime
+metni ve zaman sırası tutarsızsa satır düzeyinde gösterime geçilir.
+
+YAKLAŞIK SATIR SENKRONU
+
+Yakın süreli bir kayıt bulunamadığında Süzül, parça ve sanatçı adı
+eşleşen satır zamanlarını kontrol eder. Zamanlar şarkıya sığıyorsa ve
+aynı albümde küçük bir süre farkı varsa veya birden fazla kayıt aynı
+zamanları destekliyorsa yaklaşık eşleşmeyi deneyebilir. Bu durumda
+kelime vurgusu kapalıdır. Menüde “Yaklaşık satır senkronu” görünür.
+Süreler farklı sürümlere ait olabileceğinden eşleşme kesin değildir.
+Müzik aralarında söz görünmez.
+
+ZAMANLAMA VE RİTİM
+
+Kelime başlangıç ve bitişleri varsa uzatma vurgusu bu süreyi kullanır.
+Bitiş verisi yoksa sonraki kelimenin başlangıcından veya satır sonundan
+tahmin edilir. Bir nefes arası da uzatma gibi görünebilir. Yalnızca satır
+zamanı varsa satır bir bütün olarak vurgulanır. Uygulama ses kaydından kelime çıkarmaz.
+
+Sözler aranırken, zamanlı söz bulunmadığında ve uzun enstrümantal aralarda
+küçük bir ses dalgası görünür. “Üç nokta” ile daha sade bir animasyon
+seçebilir veya “Gizle” ile bunu kapatabilirsin. Dalga Spotify’ın Windows
+ses oturumundaki anlık seviyeye tepki verir. Ses oturumu okunamazsa örnek
+hareket kullanılır. Mikrofon kullanılmaz, ses kaydı alınmaz.
+
+Süzül birincil monitörde çalışır ve tıklamaları alttaki uygulamaya geçirir.
+Bazı özel tam ekran uygulamalarının üzerinde görünmeyebilir.
+
+VERİ VE KAPATMA
+
+Spotify için yerel eşleşme bulunmadığında çevrimiçi arama varsayılan
+olarak açıktır. Diğer oynatıcılarda ayrıca izin vermen gerekir. LRCLIB’e
+şarkı ve sanatçı adı, gerektiğinde albüm ve süre gönderilir. Tarayıcılarda
+bu bilgiler video başlığı da olabilir. Yerel söz arşivine kaydettiğin
+metinler bilgisayarında kalır. Hesap parolası gerekmez. Spotify'da ses
+çubukları oturumun seviyesini, JSON modunda varsa level değerini kullanır.
+Diğer kaynaklarda örnek hareket gösterilir.
+
+Gizlemek görünümü kapatır. Uygulamayı sonlandırmak için simgeye sağ
+tıklayıp “Süzül’den çık”ı seç. Windows başlangıcına eklenmez.
+Ayarlar %LOCALAPPDATA%\Suzul altındaki style.xml ve sources.json
+dosyalarında, şarkı stilleri styles altında, senkron ayarları sync
+altındadır. Kendi arşivin ayrı bir klasörde de olabilir.
+
+KAYNAK
+
+Windows 11 x64 üzerinde .NET Framework 4.8 ve sistem WinMetadata dosyalarıyla
+çalışır. PowerShell üzerinden kaynak klasöründe .\Build.ps1 ile derlenebilir.
+.\RunTests.ps1 çevrimdışı testleri çalıştırır. Canlı kontrol için açık
+Süzül’ü kapatıp .\Build.ps1 -Check ve ardından .\Verify.exe --verify kullan.
+API belgesi https://lrclib.net/docs adresindedir.
+
+
+
+
+

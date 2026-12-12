@@ -1,0 +1,26 @@
+﻿Add-Type -AssemblyName System.Drawing
+$bitmap=New-Object System.Drawing.Bitmap 64,64
+$g=[System.Drawing.Graphics]::FromImage($bitmap)
+$g.SmoothingMode='AntiAlias'
+$navy=[Drawing.SolidBrush]::new([Drawing.Color]::FromArgb(16,26,43))
+$mint=[Drawing.SolidBrush]::new([Drawing.Color]::FromArgb(102,255,208))
+$g.FillEllipse($navy,0,0,63,63)
+$p=[Drawing.Drawing2D.GraphicsPath]::new()
+$p.AddBezier(28,6,31,24,36,30,53,34)
+$p.AddBezier(53,34,36,37,31,43,28,59)
+$p.AddBezier(28,59,24,43,20,37,5,34)
+$p.AddBezier(5,34,20,30,24,24,28,6)
+$g.FillPath($mint,$p)
+$g.FillEllipse([Drawing.Brushes]::White,41,10,10,10)
+$memory=New-Object IO.MemoryStream
+$bitmap.Save($memory,[Drawing.Imaging.ImageFormat]::Png)
+$bytes=$memory.ToArray()
+$writer=[IO.BinaryWriter]::new([IO.File]::Create((Join-Path $PSScriptRoot 'Suzul.ico')))
+$writer.Write([byte[]](0,0,1,0,1,0,64,64,0,0,1,0,32,0))
+$writer.Write([int]$bytes.Length)
+$writer.Write([int]22)
+$writer.Write($bytes)
+$writer.Close()
+$memory.Dispose()
+$g.Dispose()
+$bitmap.Dispose()

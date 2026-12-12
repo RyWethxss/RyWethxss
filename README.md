@@ -1,93 +1,52 @@
-<div align="center">
+![Süzül 3 • Şarkı sözleri masaüstünde](media/kapak.png)
 
-<!-- Typing SVG Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=00F3FF&center=true&vcenter=true&width=800&height=100&lines=HEY+THERE!+I'M+RYWETHXSS;WELCOME+TO+MY+CYBER+SPACE" alt="Typing SVG" />
+# Süzül 3 • Windows 11 için beta
 
-<p align="center">
-  <a href="https://github.com/RyWethxss">
-    <img src="https://img.shields.io/github/followers/RyWethxss?label=Followers&logo=github&style=for-the-badge&color=7000ff&labelColor=0d0e15" alt="Followers">
-  </a>
-  <a href="https://github.com/RyWethxss?tab=repositories">
-    <img src="https://img.shields.io/github/stars/RyWethxss?label=Stars&logo=github&style=for-the-badge&color=00f3ff&labelColor=0d0e15" alt="Stars">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=RyWethxss&style=for-the-badge&color=b000ff&label=Profile+Views" alt="Profile Views" />
-</p>
+**[Windows için indir · Suzul-3.zip](https://github.com/RyWethxss/RyWethxss/raw/refs/heads/suzul/downloads/Suzul-3.zip)**　·　[Canlı demo ve stil ayarları](https://suzul.wethxss.chatgpt.site)　·　[SHA-256](downloads/SHA256SUMS.txt)　·　[Geliştirici rehberi](GELISTIRICI.md)
 
-</div>
+Bir şarkının sözlerini okumak için açık pencereni değiştirme. **Süzül**, müzikle birlikte ilerleyen sözleri ekranında istediğin yere yerleştirir. Yazının altındaki düğmeye tıklayabilirsin. İstersen fare yaklaşınca sözler gizlenir.
 
----
+![Sözlerin Süzül ile satır satır ilerleyişi](media/sozler.gif)
 
-## 🌌 About Me
+*Örnek sözlerle hazırlanmış bir gösterim. Manzara tanıtıma ait. Süzül, masaüstü arka planını değiştirmez.*
 
-```ascii
- ╔════════════════════════════════════════════════════════════════╗
- ║  🚀 Explorer of System Internals & High-Performance Applications║
- ║  ⚡ Crafting Cyber-Space Aesthetics & Modular Software          ║
- ╚════════════════════════════════════════════════════════════════╝
-```
+## İlk şarkını aç
 
-- 🔭 Currently developing: **[Anti-Gravity Command Center](https://github.com/RyWethxss/anti_gravity_app)** — Cyberpunk System Control & Launcher Panel for Linux Ubuntu.
-- ⚡ Specializing in: **Python**, **PyQt6/GUI**, **Linux Systems**, **Web Development**, and **Automation**.
-- 🛠️ Tech Aesthetics: Dark Mode, Glassmorphism, Neon Cyan (`#00f3ff`) & Deep Purple (`#7000ff`).
-- 💬 Ask me about: Python, Linux Desktop Customization, Event-Driven Architecture.
+1. Yukarıdaki bağlantıdan **Suzul-3.zip** paketini indir.
+2. ZIP’i bir klasöre çıkar. Paketteki **Suzul.exe** dosyasını aç. Bu beta dijital imza taşımıyor. Windows uyarı gösterebilir. Dosyanın kaynağını ve downloads klasöründeki SHA-256 değerini kontrol et.
+3. Spotify masaüstü uygulamasında bir parça çal. Sözler, ilk satırın kayıtlı zamanında görünür. Yalnızca görünümü denemek için **Ctrl + Shift + F10 → Ekranda dene** yolunu kullan.
 
----
+| Kısayol | İşlev |
+| --- | --- |
+| Ctrl + Shift + F10 | Ayar panelini açar |
+| Ctrl + Shift + F9 | Sözleri gizler veya gösterir |
+| Ctrl + Shift + F7 | Bu şarkıdaki sözleri 0,2 saniye geciktirir |
+| Ctrl + Shift + F8 | Bu şarkıdaki sözleri 0,2 saniye öne alır |
 
-## ⚡ Tech Stack & Ecosystem
+Saatin yanındaki yeşil yıldız simgesine sağ tıklayarak da menüyü açabilirsin.
 
-<div align="center">
+## Bir şarkıya kendi imzanı at
 
-### 💻 Languages & Frameworks
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Qt%20%2F%20PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt6" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
-</p>
+![Süzül tipografi paneli](media/tipografi.png)
 
-### 🐧 Systems & Tools
-<p>
-  <img src="https://img.shields.io/badge/Ubuntu%20Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-</p>
+- **Bir şarkıda ince italik, diğerinde kalın düz yazı.** Tipografi sekmesinde font havuzunu oluştur. Yalnızca o şarkının görünümünü değiştirmek için önce **Bu parçaya sabitle** düğmesine bas. Seçimlerini JSON dosyası olarak paylaşabilirsin.
+- **Sıradaki satırı uzakta gör.** Söylenme zamanı yaklaştıkça yazı büyür. Girişlerde ve belirgin müzik aralarında bu önizleme kapalıdır.
+- **Eksik sözleri kendin ekle.** Söz arşivinde kendi metnini yaz. İlk satırı seç, şarkıyı dinlerken satır başladığında **Zaman ekle** düğmesine bas. Sonra **Arşive kaydet**.
+- **Başka bir oynatıcı dene.** Windows’a medya bilgisi gönderen uygulamalar için Oynatıcı sekmesinden etkin oturumu seç. Geliştiriciler kendi oynatıcılarını JSON ile bağlayabilir. Örnekler ve geliştirici rehberi indirme paketinde.
 
-</div>
+## Neler bekleyebilirsin?
 
----
+Windows 11 x64 üzerinde Spotify masaüstü ve örnek JSON bağlantısıyla denendi. Diğer uygulamalarda sonuç, oynatıcının Windows’a ilettiği bilgilere bağlı. Süzül birincil ekranda çalışır. Bazı özel tam ekran oyunlarda görünmeyebilir.
 
-## 🚀 Featured Projects
+Zamanlı kayıt varsa satırlar müziği izler. Kelime zamanları güvenilir biçimde eşleştiğinde o an söylenen kelime vurgulanır. Bazı kayıtlarda zamanlama yaklaşık olabilir. **Satıra eşle** ile duyduğun satırın başlangıcını işaretleyebilirsin. Zamanlı söz yoksa küçük bir ses dalgası, üç nokta veya boş ekran seçebilirsin.
 
-<div align="center">
+## Gizlilik
 
-| Project | Description | Tech Stack | Status |
-| :--- | :--- | :--- | :---: |
-| 🌌 **[Anti-Gravity Command Center](https://github.com/RyWethxss/anti_gravity_app)** | Cyberpunk System Control & Launcher Panel for Linux | `Python` `PyQt6` `Bash` | 🟢 Active |
+Süzül önce yerel söz arşivine bakar. Spotify için çevrimiçi arama varsayılan olarak açıktır. Eşleşme bulunamazsa şarkı ve sanatçı adı, gerekirse albüm ve süre [LRCLIB](https://lrclib.net/docs) hizmetine gönderilir. Diğer oynatıcılarda çevrimiçi arama ayrı bir tercihtir. Tarayıcıda video başlıkları da sorgulanabilir. Tamamen yerel kullanım için **Oynatıcı → Arşivde yoksa LRCLIB’de ara** seçeneğini kapatıp **Uygula** düğmesine bas.
 
-</div>
+Mikrofon kullanılmaz. Spotify hesap parolası istenmez. Süzül bağımsız bir Windows uygulamasıdır.
 
----
+## Bir sorunla mı karşılaştın?
 
-## 📊 GitHub Analytics
+Bu depodaki **Issues** bölümüne oynatıcı adını, sorunun oluştuğu zamanı ve beklediğin davranışı yaz. Senkron sorunuysa şarkı, sanatçı ve yaklaşık saniye farkı yeterli. Ekran görüntüsü gerekiyorsa kişisel bilgilerini kırp.
 
-<div align="center">
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=RyWethxss&show_icons=true&theme=tokyonight&title_color=00f3ff&icon_color=7000ff&text_color=c0caf5&bg_color=0d0e15&border_color=7000ff&border_radius=10" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RyWethxss&layout=compact&theme=tokyonight&title_color=00f3ff&text_color=c0caf5&bg_color=0d0e15&border_color=7000ff&border_radius=10" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RyWethxss&theme=tokyonight&background=0d0e15&stroke=7000ff&ring=00f3ff&fire=00f3ff&currStreakNum=c0caf5&sideNums=c0caf5&sideTitle=c0caf5&border=7000ff&border_radius=10" alt="Contribution Streak" />
-</p>
-
-</div>
-
----
-
-<div align="center">
-  <sub>✨ Designed with Cyberpunk Aesthetics for <b>@RyWethxss</b></sub>
-</div>
